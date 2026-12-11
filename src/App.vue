@@ -109,7 +109,7 @@ export default {
 
 <style>
 body {
-  background-image: url('@/assets/algonquin.jpg');
+  background-image: linear-gradient(135deg, #f4efff 0%, #e3e9fb 100%);
   background-size: cover;
   background-position: center;
   background-attachment: fixed; /* Keeps the background in place when scrolling */
@@ -131,7 +131,7 @@ footer {
   bottom: 0;
   left: 0;
   right: 0;
-  background-color: #0a5620;
+  background-color: #4f57c3;
   color: #fff;
   padding: 1rem;
   margin: 0;
@@ -161,7 +161,7 @@ a {
 
 button {
   padding: 10px;
-  background-color: #005f8b;
+  background-color: #4f57c3;
   color: #fff;
   border: none;
   border-radius: 5px;
@@ -216,7 +216,7 @@ button {
 }
 
 .product-controls button:hover {
-  background-color: #005f8b;
+  background-color: #4f57c3;
 }
 
 .product-price {
@@ -277,6 +277,6 @@ button {
 }
 
 .checkout-button:hover {
-  background-color: #005f8b;
+  background-color: #4f57c3;
 }
 </style>
